@@ -10,11 +10,11 @@ services:
     # Reach the API through a reverse proxy on this network.
 
     environment:
-      TZ: Europe/Berlin
+      TZ: America/Vancouver
       SELF_UPDATE_ENABLED: "true"
       SELF_UPDATE_STRATEGY: auto
       POLL_CONFIG: |
-        - url: https://github.com/example/infra.git
+        - url: https://github.com/gregjcdyer/git-ops.git
           reference: main
           interval: 300
       # Private repository: uncomment these two lines, the "secrets" lines below
