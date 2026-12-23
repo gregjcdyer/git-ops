@@ -25,7 +25,7 @@ services:
 
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
-      - data:/data
+      - /home/serveradmin/doco-cd/data:/data
 
     # The health gate decides whether the new version is kept. Without a
     # healthcheck doco-cd falls back to running `doco-cd healthcheck` inside
@@ -38,9 +38,6 @@ services:
 
     # secrets:
     #   - git_access_token
-
-volumes:
-  data:
 
 # Path of the token file.
 # secrets:
