@@ -3,6 +3,6 @@
 # must match the managed Compose project and service so doco-cd recognises
 # the stack as its own after the bootstrap.
 name: doco-cd
-working_dir: infra/doco-cd
+working_dir: mgmt/doco-cd
 compose_files: [compose.yaml]
 timeout: 120
